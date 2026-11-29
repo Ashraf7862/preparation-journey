@@ -21,7 +21,7 @@ Explanation: The 4 subsets of [1,3] are:
 0 + 1 + 3 + 2 = 6'''
 
 class Solution:
-    def subsetXORSum(self, nums: List[int]) -> int:
+    def subsetXORSum(self, nums) -> int:
         n=len(nums)
         total=0
         def func(i,s):
