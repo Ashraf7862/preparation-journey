@@ -1,0 +1,33 @@
+'''You are given 2 integer arrays nums1 and nums2 of lengths n and m respectively. You are also given a positive integer k.
+
+A pair (i, j) is called good if nums1[i] is divisible by nums2[j] * k (0 <= i <= n - 1, 0 <= j <= m - 1).
+
+Return the total number of good pairs.
+
+ 
+
+Example 1:
+
+Input: nums1 = [1,3,4], nums2 = [1,3,4], k = 1
+
+Output: 5
+
+Explanation:
+
+The 5 good pairs are (0, 0), (1, 0), (1, 1), (2, 0), and (2, 2).'''
+
+class Solution:
+    def numberOfPairs(self, nums1, nums2, k: int) -> int:
+        n=len(nums1)
+        m=len(nums2)
+        for i in range(m):
+            nums2[i]*=k
+        count=0
+        for i in range(n):
+            for j in range(m):
+                if nums1[i]%nums2[j]==0:
+                    count+=1
+        return count
+
+object=Solution()
+print(object.numberOfPairs([1,2,3],[1,3,4],1))

@@ -19,7 +19,7 @@ Mountain 4 is stable because height[3] == 4 is greater than threshold == 2.
 '''
 
 class Solution:
-    def stableMountains(self, height: List[int], threshold: int) -> List[int]:
+    def stableMountains(self, height, threshold: int):
         res=[]
         n=len(height)
         for i in range(1,n):
