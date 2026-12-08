@@ -17,7 +17,7 @@ The strictly decreasing subarrays of nums are [1], [2], [3], [3], [4], [3,2], an
 Hence, we return 2.'''
 
 class Solution:
-    def longestMonotonicSubarray(self, nums: List[int]) -> int:
+    def longestMonotonicSubarray(self, nums):
         n=len(nums)
         inc=1
         dec=1
