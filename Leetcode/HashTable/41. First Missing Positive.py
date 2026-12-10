@@ -12,7 +12,7 @@ Explanation: The numbers in the range [1,2] are all in the array.'''
 
 
 class Solution:
-    def firstMissingPositive(self, nums: List[int]) -> int:
+    def firstMissingPositive(self, nums):
         n=len(nums)
         for i in range(n):
             while 1<=nums[i]<=n and nums[nums[i]-1]!=nums[i]:
