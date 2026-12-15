@@ -17,7 +17,7 @@ Explanation:
 The first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].
 The second group has a top left corner at land[1][1] and a bottom right corner at land[2][2].'''
 
-
+from collections import deque
 class Solution:
     def findFarmland(self, grid: list[list[int]]) -> list[list[int]]:
         n=len(grid)
