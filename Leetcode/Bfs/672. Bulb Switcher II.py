@@ -18,6 +18,8 @@ Explanation: Status can be:
 - [off] by pressing button 1
 - [on] by pressing button 2'''
 
+from collections import deque
+
 class Solution:
     def flipLights(self, n: int, presses: int) -> int:
         bulb=(1<<n)-1
